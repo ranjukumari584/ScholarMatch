@@ -1,16 +1,69 @@
-# React + Vite
+# 🎓 ScholarMatch – Scholarship Finder
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-Currently, two official plugins are available:
+## 📌 About the Project
+ScholarMatch is a React-based web application designed to help students discover and explore suitable scholarship opportunities. It allows students to manage their profiles, find scholarships, save opportunities, and track their applications in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+## ✨ Features
+User Registration and Login
+Student Profile Creation
+Scholarship Search and Filtering
+Profile-Based Scholarship Matching
+Save Favourite Scholarships
+Track Scholarship Applications and Status
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the Oxlint configuration
+## 🛠️ Technologies Used
+**Frontend:** React.js, Vite
+**Authentication:** Firebase Authentication
+**Database:** Firebase Firestore
+**Languages:** JavaScript, HTML, CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+## 🚀 How to Run the Project
+
+
+Clone the repository:
+   bash
+   git clone YOUR_REPOSITORY_URL
+   
+
+
+2. Navigate to the project folder:
+   bash
+   cd ScholarMatch
+   
+
+
+3. Install dependencies:
+   bash
+   npm install
+   
+
+
+4. Start the development server:
+   bash
+   npm run dev
+   
+
+
+5. Open the local URL displayed in your terminal.
+
+
+## 🎯 Objective
+To simplify scholarship discovery and help students manage scholarship opportunities and application progress efficiently.
+
+
+## ⚠️ Disclaimer
+Scholarship matches are provided for guidance only. Students should verify eligibility criteria and application requirements through the official scholarship providers.
+
+
+## 👩‍💻 Project Contributors
+Developed as a collaborative project by our team.
+
+
+---
+
+
+**ScholarMatch – Making Scholarship Discovery Easier!** 🎓
